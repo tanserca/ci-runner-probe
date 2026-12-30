@@ -1,0 +1,12 @@
+name: Runner probe
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Saludar
+        run: echo "runner OK "
