@@ -9,4 +9,4 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Saludar
-        run: echo "runner OK "
+        run: echo "runner OK"
